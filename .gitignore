@@ -1,0 +1,22 @@
+# Archivos de notas del usuario / Agente AI
+agente.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos Virtuales (por si acaso)
+venv/
+env/
+.venv/
+
+# IDEs y Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema Operativo
+.DS_Store
+Thumbs.db

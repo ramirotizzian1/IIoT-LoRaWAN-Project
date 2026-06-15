@@ -1,0 +1,20 @@
+[general]
+log_level=4
+
+[integration.mqtt.auth.generic]
+server="tcp://mosquitto:1883"
+username=""
+password=""
+
+[integration.mqtt]
+event_topic_template="eu868/gateway/{{ .GatewayID }}/event/{{ .EventType }}"
+command_topic_template="eu868/gateway/{{ .GatewayID }}/command/#"
+
+[backend]
+type="semtech_udp"
+
+  [backend.semtech_udp]
+  udp_bind="0.0.0.0:1700"
+  
+  # Set fake_rx_time to true in case the gateway does not have a GPS
+  fake_rx_time=true
